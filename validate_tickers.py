@@ -76,6 +76,12 @@ def load_tickers(path: Path = BASE_DIR / "tickers.py") -> dict[str, str]:
     ]
     if len(definitions) != 1 or not isinstance(definitions[0], ast.Dict):
         raise ValueError("TICKERSは1つの辞書リテラルとして定義してください。")
+    references = [
+        node for node in ast.walk(tree)
+        if isinstance(node, ast.Name) and node.id == "TICKERS"
+    ]
+    if len(references) != 1:
+        raise ValueError("TICKERSの後付け更新・再定義は検証できません。辞書リテラル内で編集してください。")
     entries = {}
     seen = set()
     for key_node, value_node in zip(definitions[0].keys, definitions[0].values):

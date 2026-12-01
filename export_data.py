@@ -99,6 +99,7 @@ def main():
     """全銘柄を分析し、日次CSVを保存する。"""
     analysis_executed_at = get_analysis_executed_at()
     results = []
+    failed_tickers = []
 
     for ticker, name in TICKERS.items():
         result, _ = analyze_ticker(
@@ -109,6 +110,19 @@ def main():
 
         if result is not None:
             results.append(result)
+        else:
+            failed_tickers.append((ticker, name))
+            print(f"WARNING: データ取得・分析失敗: {ticker} ({name})")
+
+    print(
+        f"分析対象銘柄数: {len(TICKERS)}, "
+        f"分析成功銘柄数: {len(results)}, "
+        f"分析失敗銘柄数: {len(failed_tickers)}"
+    )
+    if failed_tickers:
+        print("失敗した銘柄コードと名称:")
+        for ticker, name in failed_tickers:
+            print(f"- {ticker} ({name})")
 
     if not results:
         raise RuntimeError("保存対象となる分析結果がありません。")

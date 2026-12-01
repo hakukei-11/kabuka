@@ -183,6 +183,16 @@ class ConfigTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             self.load('TICKERS = {"MRSH": None}\n')
 
+    def test_post_definition_mutations_cannot_bypass_validation(self):
+        for extra in [
+            'TICKERS["BAD"] = "Wrong company"',
+            'TICKERS.update({"BAD": "Wrong company"})',
+            'TICKERS: dict = {"BAD": "Wrong company"}',
+            'def mutate():\n    TICKERS["BAD"] = "Wrong company"',
+        ]:
+            with self.subTest(extra=extra), self.assertRaises(ValueError):
+                self.load('TICKERS = {"MRSH": "Marsh"}\n' + extra + '\n')
+
 
 class OfficialParserTests(unittest.TestCase):
     def test_xlsx_sparse_columns_numeric_code_and_shared_name(self):
@@ -382,6 +392,14 @@ class CsvMissingTests(unittest.TestCase):
 
 
 class HttpTests(unittest.TestCase):
+    def test_forbidden_does_not_retry_or_become_an_empty_master(self):
+        error = urllib.error.HTTPError("https://example.invalid/master", 403, "forbidden", {}, None)
+        with patch("urllib.request.urlopen", side_effect=error) as opening, patch("time.sleep") as sleeping:
+            with self.assertRaisesRegex(validator.OfficialDataError, "HTTP 403"):
+                validator.fetch_bytes("https://example.invalid/master", "test", attempts=3)
+            self.assertEqual(opening.call_count, 1)
+            sleeping.assert_not_called()
+
     def test_user_agent_timeout_and_one_successful_request(self):
         with patch("urllib.request.urlopen", return_value=FakeResponse(b"master")) as opening:
             self.assertEqual(validator.fetch_bytes("https://example.invalid/master", "kabuka-test/1.0 test@example.invalid", timeout=7, attempts=3), b"master")
