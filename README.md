@@ -8,6 +8,7 @@ yfinanceの株価を分析し、GitHub Actionsで日次CSVを作成するプロ�
 
 `tickers.py` を編集したときは、Python 3.10以上で次を実行してください。
 検証スクリプトは標準ライブラリのみを使い、追加のpip installは不要です。
+実行前に、後述のSEC_USER_AGENTを設定してください。
 
 ```bash
 python validate_tickers.py
@@ -44,10 +45,28 @@ QPSの旧・新価格系列の結合や過去CSV・過去レポートの書換�
 
 ### 通信と終了コード
 
-User-Agentにはプロジェクト名・公式リポジトリ・問い合わせ先を宣言しています。
-SEC向けの実際の管理者連絡先を指定する場合は、環境変数
-`SEC_USER_AGENT` に設定できます（例: `your-project/1.0 admin@example.com`）。
+SECのUser-Agentは、環境変数`SEC_USER_AGENT`へプロジェクト名と実際の
+管理者メールアドレスを設定してください。未設定・空欄・メールなし・
+改行入り等の不正設定では、外部へ通信する前に終了コード2で停止します。
+自動的にGitのメールやGitHubアカウントから連絡先を流用しません。
+JPXへの通信はプロジェクトの既定User-Agentを使い、SEC用の連絡先を送りません。
+設定値は検証スクリプトのログ・エラーメッセージへ出力しません。
 トークン等の秘密情報をこの変数へ含めないでください。
+
+SEC公式のアクセス案内:
+https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data
+
+ローカルPowerShellで一時設定する場合は、値を画面や履歴へ表示しないよう
+次の方法で入力できます。入力値は`kabuka/1.0`、空白、管理者メールの形式です。
+他人の連絡先・架空のメール・説明用のサンプル値をそのまま使わないでください。
+
+```powershell
+$kabukaSecInput = Read-Host "SEC用User-Agent（プロジェクト名と管理者メール）" -AsSecureString
+$env:SEC_USER_AGENT = [System.Net.NetworkCredential]::new("", $kabukaSecInput).Password
+python validate_tickers.py
+Remove-Item Env:\SEC_USER_AGENT
+Remove-Variable kabukaSecInput
+```
 
 - 終了コード0: 全銘柄が一致し、指定時はCSV欠落もなし。
 - 終了コード1: 未掲載コード、未承認名、またはCSV欠落を検出。
@@ -58,8 +77,22 @@ HTTP 408 / 429 / 500 / 502 / 503 / 504に限ります。
 403は即座に取得失敗とし、空マスターや正常判定に置換しません。
 証明書検証は無効化しません。JPX一覧は月次公表のため直近変更の反映に
 遅れがあり得ます。取得先の形式変更も対応が必要なエラーとして停止します。
+正しい識別情報でも配信側の制限等で403になることがあり、
+User-Agent設定だけで解消するとは限りません。403を無視したり、
+非公式ミラーや古いテストデータで本番検証を成功扱いにしたりしません。
+継続する場合はSECのFAQを確認してください。問い合わせの送信は自動では行いません。
+https://www.sec.gov/about/webmaster-frequently-asked-questions
 
 ## GitHub Actions
+
+リポジトリの`Settings → Secrets and variables → Actions → New repository secret`
+から、名前を`SEC_USER_AGENT`、値をプロジェクト名と実際の管理者メールにして
+保存してください。値をソースコードやこのチャットへ貼る必要はありません。
+両ワークフローの公式照合ステップだけにSecretを渡します。
+フォークからのPR等、Secretを利用できない実行も検証成功とは扱いません。
+Secretの保存だけでは検証は再実行されません。
+確認は`Ticker Master Validation`の失敗ジョブだけを再実行し、
+本番のDaily ExportやStock Close Update Checkerをテスト目的で実行しないでください。
 
 Daily Exportの`Run export_data.py`直前に`Validate ticker master`を実行します。
 失敗時はCSV生成・LINE通知・候補追跡・バックテスト・CSVコミットへ進みません。

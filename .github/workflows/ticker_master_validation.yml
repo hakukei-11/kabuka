@@ -36,4 +36,6 @@ jobs:
       - name: Test validator without third-party packages
         run: python -B -S -m unittest -v test_validate_tickers
       - name: Validate official ticker master
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
         run: python -B -S validate_tickers.py

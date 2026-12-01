@@ -434,6 +434,85 @@ class HttpTests(unittest.TestCase):
             self.assertLessEqual(sleeping.call_count, 2)
 
 
+class SecConnectionConfigurationTests(unittest.TestCase):
+    AGENT = "kabuka-test/1.0 operator@example.invalid"
+
+    def test_missing_or_blank_configuration_is_explicit_error(self):
+        for settings in [{}, {"SEC_USER_AGENT": ""}, {"SEC_USER_AGENT": "   "}]:
+            with self.subTest(settings=bool(settings)), patch.dict(validator.os.environ, settings, clear=True):
+                with self.assertRaisesRegex(ValueError, "SEC接続設定不足"):
+                    validator.get_sec_user_agent()
+
+    def test_controls_non_ascii_and_oversized_headers_are_rejected_without_value(self):
+        for value in [
+            self.AGENT + "\r\n", self.AGENT + "\nInjected: header",
+            self.AGENT + "\t", self.AGENT + "日本語", self.AGENT + "x" * 513,
+        ]:
+            with self.subTest(length=len(value)), patch.dict(validator.os.environ, {"SEC_USER_AGENT": value}):
+                with self.assertRaises(ValueError) as raised:
+                    validator.get_sec_user_agent()
+                self.assertNotIn("operator@example.invalid", str(raised.exception))
+
+    def test_contact_email_is_required(self):
+        with patch.dict(validator.os.environ, {"SEC_USER_AGENT": validator.DEFAULT_USER_AGENT}):
+            with self.assertRaisesRegex(ValueError, "管理者メール"):
+                validator.get_sec_user_agent()
+
+    def test_project_name_is_required_along_with_email(self):
+        with patch.dict(validator.os.environ, {"SEC_USER_AGENT": "operator@example.invalid"}):
+            with self.assertRaisesRegex(ValueError, "プロジェクト名"):
+                validator.get_sec_user_agent()
+
+    def test_valid_declared_identity_only_trims_surrounding_spaces(self):
+        with patch.dict(validator.os.environ, {"SEC_USER_AGENT": "  " + self.AGENT + "  "}):
+            self.assertEqual(validator.get_sec_user_agent(), self.AGENT)
+
+    def test_contact_is_only_sent_to_sec_and_not_logged(self):
+        output = io.StringIO()
+        with patch.dict(validator.os.environ, {"SEC_USER_AGENT": self.AGENT}), patch.object(
+            validator, "fetch_bytes", return_value=b"mock"
+        ) as fetching, patch.object(
+            validator, "parse_jpx_xlsx", return_value={"6674.T": "GSユアサ"}
+        ), patch.object(
+            validator, "parse_sec_json", return_value={"MRSH": "Marsh & McLennan"}
+        ), contextlib.redirect_stdout(output):
+            names = validator.fetch_official_masters()
+        self.assertEqual(fetching.call_args_list[0].args, (validator.JPX_URL, validator.DEFAULT_USER_AGENT))
+        self.assertEqual(fetching.call_args_list[1].args, (validator.SEC_URL, self.AGENT))
+        self.assertEqual(len(names), 2)
+        self.assertNotIn(self.AGENT, output.getvalue())
+        self.assertNotIn("operator@example.invalid", output.getvalue())
+
+    def test_missing_configuration_fails_before_any_http_request(self):
+        with patch.dict(validator.os.environ, {}, clear=True), patch.object(validator, "fetch_bytes") as fetching:
+            with self.assertRaisesRegex(ValueError, "SEC_USER_AGENT"):
+                validator.fetch_official_masters()
+            fetching.assert_not_called()
+
+    def test_configuration_failure_returns_two_without_logging_contact(self):
+        output, errors = io.StringIO(), io.StringIO()
+        secret = self.AGENT + "\nInvalid"
+        with patch.dict(validator.os.environ, {"SEC_USER_AGENT": secret}), patch.object(
+            validator, "load_tickers", return_value={"MRSH": "Marsh & McLennan"}
+        ), patch.object(
+            validator, "load_name_aliases", return_value=set()
+        ), patch.object(
+            validator, "fetch_bytes"
+        ) as fetching, contextlib.redirect_stdout(output), contextlib.redirect_stderr(errors):
+            code = validator.main([])
+        self.assertEqual(code, 2)
+        fetching.assert_not_called()
+        self.assertIn("設定・入力ファイル検証失敗", errors.getvalue())
+        self.assertIn("SEC_USER_AGENT", errors.getvalue())
+        self.assertNotIn("operator@example.invalid", output.getvalue() + errors.getvalue())
+
+    def test_both_workflows_wire_the_repository_secret(self):
+        for name in ["daily_export.yml", "ticker_master_validation.yml"]:
+            with self.subTest(workflow=name):
+                source = (validator.BASE_DIR / ".github" / "workflows" / name).read_text(encoding="utf-8")
+                self.assertIn("SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}", source)
+
+
 class CliTests(unittest.TestCase):
     CONFIGURED = {"464A.T": "QPSホールディングス", "MRSH": "Marsh & McLennan"}
 

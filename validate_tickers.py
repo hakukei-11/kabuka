@@ -360,12 +360,31 @@ def validate_csv(configured: dict[str, str], path: Path) -> list[tuple[str, str]
     ]
 
 
+def get_sec_user_agent() -> str:
+    """管理者が明示設定したSEC用識別情報だけを使う。値はエラーへ含めない。"""
+    raw_value = os.environ.get("SEC_USER_AGENT", "")
+    value = raw_value.strip()
+    if not value:
+        raise ValueError(
+            "SEC接続設定不足: SEC_USER_AGENTにプロジェクト名と実際の管理者メールを"
+            "設定してください。GitHub Actionsでは同名のRepository secretを使用します。"
+        )
+    if len(raw_value) > 512 or any(ord(character) < 32 or ord(character) > 126 for character in raw_value):
+        raise ValueError("SEC_USER_AGENTは512文字以内のASCIIの1行で設定してください。")
+    contact = re.search(r"[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}", value)
+    if contact is None:
+        raise ValueError("SEC_USER_AGENTには実際の管理者メールアドレスを含めてください。")
+    if not re.search(r"[A-Za-z0-9]", value[:contact.start()]):
+        raise ValueError("SEC_USER_AGENTにはメールアドレスの前にプロジェクト名も含めてください。")
+    return value
+
+
 def fetch_official_masters() -> dict[str, str]:
-    user_agent = os.environ.get("SEC_USER_AGENT", DEFAULT_USER_AGENT)
+    sec_user_agent = get_sec_user_agent()
     result = {}
-    for label, url, parser in [
-        ("JPX", JPX_URL, parse_jpx_xlsx),
-        ("SEC", SEC_URL, parse_sec_json),
+    for label, url, parser, user_agent in [
+        ("JPX", JPX_URL, parse_jpx_xlsx, DEFAULT_USER_AGENT),
+        ("SEC", SEC_URL, parse_sec_json, sec_user_agent),
     ]:
         try:
             names = parser(fetch_bytes(url, user_agent))
