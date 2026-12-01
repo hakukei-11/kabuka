@@ -1,0 +1,41 @@
+# ticker_master_validation.yml
+name: Ticker Master Validation
+
+on:
+  pull_request:
+    paths:
+      - "tickers.py"
+      - "ticker_name_aliases.json"
+      - "validate_tickers.py"
+      - "test_validate_tickers.py"
+      - ".github/workflows/ticker_master_validation.yml"
+  push:
+    branches:
+      - "fix/official-ticker-master"
+    paths:
+      - "tickers.py"
+      - "ticker_name_aliases.json"
+      - "validate_tickers.py"
+      - "test_validate_tickers.py"
+      - ".github/workflows/ticker_master_validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: "3.10"
+      - name: Test validator without third-party packages
+        run: python -B -S -m unittest -v test_validate_tickers
+      - name: Validate official ticker master
+        env:
+          SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
+        run: python -B -S validate_tickers.py
