@@ -1,0 +1,630 @@
+{
+  "schema_version": 1,
+  "verified_on": "2026-12-02",
+  "sources": {
+    "JPX": "https://www.jpx.co.jp/markets/statistics-equities/misc/tvdivq0000001vg2-att/data_j.xlsx",
+    "SEC": "https://www.sec.gov/files/company_tickers.json"
+  },
+  "aliases": [
+    {
+      "ticker": "2502.T",
+      "registered_name": "アサヒグループHD",
+      "official_name": "アサヒグループホールディングス"
+    },
+    {
+      "ticker": "2503.T",
+      "registered_name": "キリンHD",
+      "official_name": "キリンホールディングス"
+    },
+    {
+      "ticker": "3289.T",
+      "registered_name": "東急不動産HD",
+      "official_name": "東急不動産ホールディングス"
+    },
+    {
+      "ticker": "3382.T",
+      "registered_name": "セブン＆アイHD",
+      "official_name": "セブン＆アイ・ホールディングス"
+    },
+    {
+      "ticker": "3861.T",
+      "registered_name": "王子HD",
+      "official_name": "王子ホールディングス"
+    },
+    {
+      "ticker": "4478.T",
+      "registered_name": "freee",
+      "official_name": "フリー"
+    },
+    {
+      "ticker": "4578.T",
+      "registered_name": "大塚HD",
+      "official_name": "大塚ホールディングス"
+    },
+    {
+      "ticker": "4901.T",
+      "registered_name": "富士フイルムHD",
+      "official_name": "富士フイルムホールディングス"
+    },
+    {
+      "ticker": "5020.T",
+      "registered_name": "ENEOS",
+      "official_name": "ＥＮＥＯＳホールディングス"
+    },
+    {
+      "ticker": "5901.T",
+      "registered_name": "東洋製罐グループHD",
+      "official_name": "東洋製罐グループホールディングス"
+    },
+    {
+      "ticker": "6098.T",
+      "registered_name": "リクルート",
+      "official_name": "リクルートホールディングス"
+    },
+    {
+      "ticker": "6301.T",
+      "registered_name": "コマツ",
+      "official_name": "小松製作所"
+    },
+    {
+      "ticker": "6674.T",
+      "registered_name": "GSユアサ",
+      "official_name": "ジーエス・ユアサ　コーポレーション"
+    },
+    {
+      "ticker": "6752.T",
+      "registered_name": "パナソニックHD",
+      "official_name": "パナソニック　ホールディングス"
+    },
+    {
+      "ticker": "7267.T",
+      "registered_name": "ホンダ",
+      "official_name": "本田技研工業"
+    },
+    {
+      "ticker": "8306.T",
+      "registered_name": "三菱UFJフィナンシャルグループ",
+      "official_name": "三菱ＵＦＪフィナンシャル・グループ"
+    },
+    {
+      "ticker": "8308.T",
+      "registered_name": "りそなHD",
+      "official_name": "りそなホールディングス"
+    },
+    {
+      "ticker": "8766.T",
+      "registered_name": "東京海上HD",
+      "official_name": "東京海上ホールディングス"
+    },
+    {
+      "ticker": "9020.T",
+      "registered_name": "JR東日本",
+      "official_name": "東日本旅客鉄道"
+    },
+    {
+      "ticker": "9021.T",
+      "registered_name": "JR西日本",
+      "official_name": "西日本旅客鉄道"
+    },
+    {
+      "ticker": "9022.T",
+      "registered_name": "JR東海",
+      "official_name": "東海旅客鉄道"
+    },
+    {
+      "ticker": "AAPL",
+      "registered_name": "Apple",
+      "official_name": "Apple Inc."
+    },
+    {
+      "ticker": "ABBV",
+      "registered_name": "AbbVie",
+      "official_name": "AbbVie Inc."
+    },
+    {
+      "ticker": "ABNB",
+      "registered_name": "Airbnb",
+      "official_name": "Airbnb, Inc."
+    },
+    {
+      "ticker": "ACN",
+      "registered_name": "Accenture",
+      "official_name": "Accenture plc"
+    },
+    {
+      "ticker": "ADBE",
+      "registered_name": "Adobe",
+      "official_name": "ADOBE INC."
+    },
+    {
+      "ticker": "ADP",
+      "registered_name": "Automatic Data Processing",
+      "official_name": "AUTOMATIC DATA PROCESSING INC"
+    },
+    {
+      "ticker": "AEP",
+      "registered_name": "American Electric Power",
+      "official_name": "AMERICAN ELECTRIC POWER CO INC"
+    },
+    {
+      "ticker": "AMAT",
+      "registered_name": "Applied Materials",
+      "official_name": "APPLIED MATERIALS INC /DE"
+    },
+    {
+      "ticker": "AMD",
+      "registered_name": "Advanced Micro Devices",
+      "official_name": "ADVANCED MICRO DEVICES INC"
+    },
+    {
+      "ticker": "AMZN",
+      "registered_name": "Amazon",
+      "official_name": "AMAZON COM INC"
+    },
+    {
+      "ticker": "AVGO",
+      "registered_name": "Broadcom",
+      "official_name": "Broadcom Inc."
+    },
+    {
+      "ticker": "BA",
+      "registered_name": "Boeing",
+      "official_name": "BOEING CO"
+    },
+    {
+      "ticker": "BAC",
+      "registered_name": "Bank of America",
+      "official_name": "BANK OF AMERICA CORP /DE/"
+    },
+    {
+      "ticker": "BDX",
+      "registered_name": "Becton Dickinson",
+      "official_name": "BECTON DICKINSON & CO"
+    },
+    {
+      "ticker": "BKNG",
+      "registered_name": "Booking Holdings",
+      "official_name": "Booking Holdings Inc."
+    },
+    {
+      "ticker": "BLK",
+      "registered_name": "BlackRock",
+      "official_name": "BlackRock, Inc."
+    },
+    {
+      "ticker": "BRK-B",
+      "registered_name": "Berkshire Hathaway",
+      "official_name": "BERKSHIRE HATHAWAY INC"
+    },
+    {
+      "ticker": "C",
+      "registered_name": "Citigroup",
+      "official_name": "CITIGROUP INC"
+    },
+    {
+      "ticker": "CAT",
+      "registered_name": "Caterpillar",
+      "official_name": "CATERPILLAR INC"
+    },
+    {
+      "ticker": "CL",
+      "registered_name": "Colgate-Palmolive",
+      "official_name": "COLGATE PALMOLIVE CO"
+    },
+    {
+      "ticker": "COST",
+      "registered_name": "Costco",
+      "official_name": "COSTCO WHOLESALE CORP /NEW"
+    },
+    {
+      "ticker": "CRM",
+      "registered_name": "Salesforce",
+      "official_name": "Salesforce, Inc."
+    },
+    {
+      "ticker": "CRWD",
+      "registered_name": "CrowdStrike",
+      "official_name": "CrowdStrike Holdings, Inc."
+    },
+    {
+      "ticker": "CSCO",
+      "registered_name": "Cisco Systems",
+      "official_name": "CISCO SYSTEMS, INC."
+    },
+    {
+      "ticker": "CVX",
+      "registered_name": "Chevron",
+      "official_name": "CHEVRON CORP"
+    },
+    {
+      "ticker": "DDOG",
+      "registered_name": "Datadog",
+      "official_name": "Datadog, Inc."
+    },
+    {
+      "ticker": "DE",
+      "registered_name": "Deere",
+      "official_name": "DEERE & CO"
+    },
+    {
+      "ticker": "DHR",
+      "registered_name": "Danaher",
+      "official_name": "DANAHER CORP /DE/"
+    },
+    {
+      "ticker": "DIS",
+      "registered_name": "Disney",
+      "official_name": "Walt Disney Co"
+    },
+    {
+      "ticker": "DUK",
+      "registered_name": "Duke Energy",
+      "official_name": "Duke Energy CORP"
+    },
+    {
+      "ticker": "EL",
+      "registered_name": "Estee Lauder",
+      "official_name": "ESTEE LAUDER COMPANIES INC"
+    },
+    {
+      "ticker": "EMR",
+      "registered_name": "Emerson Electric",
+      "official_name": "EMERSON ELECTRIC CO"
+    },
+    {
+      "ticker": "ETN",
+      "registered_name": "Eaton",
+      "official_name": "Eaton Corp plc"
+    },
+    {
+      "ticker": "FDX",
+      "registered_name": "FedEx",
+      "official_name": "FEDEX CORP"
+    },
+    {
+      "ticker": "FTNT",
+      "registered_name": "Fortinet",
+      "official_name": "Fortinet, Inc."
+    },
+    {
+      "ticker": "GE",
+      "registered_name": "General Electric",
+      "official_name": "GENERAL ELECTRIC CO"
+    },
+    {
+      "ticker": "GILD",
+      "registered_name": "Gilead Sciences",
+      "official_name": "GILEAD SCIENCES, INC."
+    },
+    {
+      "ticker": "GOOG",
+      "registered_name": "Alphabet Class C",
+      "official_name": "Alphabet Inc."
+    },
+    {
+      "ticker": "GOOGL",
+      "registered_name": "Alphabet Class A",
+      "official_name": "Alphabet Inc."
+    },
+    {
+      "ticker": "GS",
+      "registered_name": "Goldman Sachs",
+      "official_name": "GOLDMAN SACHS GROUP INC"
+    },
+    {
+      "ticker": "HCA",
+      "registered_name": "HCA Healthcare",
+      "official_name": "HCA Healthcare, Inc."
+    },
+    {
+      "ticker": "HD",
+      "registered_name": "Home Depot",
+      "official_name": "HOME DEPOT, INC."
+    },
+    {
+      "ticker": "HON",
+      "registered_name": "Honeywell",
+      "official_name": "HONEYWELL INTERNATIONAL INC"
+    },
+    {
+      "ticker": "IBM",
+      "registered_name": "IBM",
+      "official_name": "INTERNATIONAL BUSINESS MACHINES CORP"
+    },
+    {
+      "ticker": "INTC",
+      "registered_name": "Intel",
+      "official_name": "INTEL CORP"
+    },
+    {
+      "ticker": "ISRG",
+      "registered_name": "Intuitive Surgical",
+      "official_name": "INTUITIVE SURGICAL INC"
+    },
+    {
+      "ticker": "JPM",
+      "registered_name": "JPMorgan Chase",
+      "official_name": "JPMORGAN CHASE & CO"
+    },
+    {
+      "ticker": "KDP",
+      "registered_name": "Keurig Dr Pepper",
+      "official_name": "Keurig Dr Pepper Inc."
+    },
+    {
+      "ticker": "KO",
+      "registered_name": "Coca-Cola",
+      "official_name": "COCA COLA CO"
+    },
+    {
+      "ticker": "LIN",
+      "registered_name": "Linde",
+      "official_name": "LINDE PLC"
+    },
+    {
+      "ticker": "LMT",
+      "registered_name": "Lockheed Martin",
+      "official_name": "LOCKHEED MARTIN CORP"
+    },
+    {
+      "ticker": "LOW",
+      "registered_name": "Lowe's",
+      "official_name": "LOWES COMPANIES INC"
+    },
+    {
+      "ticker": "LRCX",
+      "registered_name": "Lam Research",
+      "official_name": "LAM RESEARCH CORP"
+    },
+    {
+      "ticker": "MA",
+      "registered_name": "Mastercard",
+      "official_name": "Mastercard Inc"
+    },
+    {
+      "ticker": "MAR",
+      "registered_name": "Marriott",
+      "official_name": "MARRIOTT INTERNATIONAL INC /MD/"
+    },
+    {
+      "ticker": "MCD",
+      "registered_name": "McDonald's",
+      "official_name": "MCDONALDS CORP"
+    },
+    {
+      "ticker": "MDB",
+      "registered_name": "MongoDB",
+      "official_name": "MongoDB, Inc."
+    },
+    {
+      "ticker": "MDT",
+      "registered_name": "Medtronic",
+      "official_name": "Medtronic plc"
+    },
+    {
+      "ticker": "MELI",
+      "registered_name": "MercadoLibre",
+      "official_name": "MERCADOLIBRE INC"
+    },
+    {
+      "ticker": "META",
+      "registered_name": "Meta Platforms",
+      "official_name": "Meta Platforms, Inc."
+    },
+    {
+      "ticker": "MNST",
+      "registered_name": "Monster Beverage",
+      "official_name": "Monster Beverage Corp"
+    },
+    {
+      "ticker": "MO",
+      "registered_name": "Altria",
+      "official_name": "ALTRIA GROUP, INC."
+    },
+    {
+      "ticker": "MRK",
+      "registered_name": "Merck",
+      "official_name": "Merck & Co., Inc."
+    },
+    {
+      "ticker": "MRSH",
+      "registered_name": "Marsh & McLennan",
+      "official_name": "MARSH & MCLENNAN COMPANIES, INC."
+    },
+    {
+      "ticker": "MSFT",
+      "registered_name": "Microsoft",
+      "official_name": "MICROSOFT CORP"
+    },
+    {
+      "ticker": "MU",
+      "registered_name": "Micron Technology",
+      "official_name": "MICRON TECHNOLOGY INC"
+    },
+    {
+      "ticker": "NEE",
+      "registered_name": "NextEra Energy",
+      "official_name": "NEXTERA ENERGY INC"
+    },
+    {
+      "ticker": "NET",
+      "registered_name": "Cloudflare",
+      "official_name": "Cloudflare, Inc."
+    },
+    {
+      "ticker": "NFLX",
+      "registered_name": "Netflix",
+      "official_name": "NETFLIX INC"
+    },
+    {
+      "ticker": "NOW",
+      "registered_name": "ServiceNow",
+      "official_name": "ServiceNow, Inc."
+    },
+    {
+      "ticker": "NSC",
+      "registered_name": "Norfolk Southern",
+      "official_name": "NORFOLK SOUTHERN CORP"
+    },
+    {
+      "ticker": "NVDA",
+      "registered_name": "NVIDIA",
+      "official_name": "NVIDIA CORP"
+    },
+    {
+      "ticker": "ORCL",
+      "registered_name": "Oracle",
+      "official_name": "ORACLE CORP"
+    },
+    {
+      "ticker": "PANW",
+      "registered_name": "Palo Alto Networks",
+      "official_name": "Palo Alto Networks Inc"
+    },
+    {
+      "ticker": "PEP",
+      "registered_name": "PepsiCo",
+      "official_name": "PEPSICO INC"
+    },
+    {
+      "ticker": "PFE",
+      "registered_name": "Pfizer",
+      "official_name": "PFIZER INC"
+    },
+    {
+      "ticker": "PG",
+      "registered_name": "Procter & Gamble",
+      "official_name": "PROCTER & GAMBLE Co"
+    },
+    {
+      "ticker": "PLD",
+      "registered_name": "Prologis",
+      "official_name": "Prologis, Inc."
+    },
+    {
+      "ticker": "PLTR",
+      "registered_name": "Palantir Technologies",
+      "official_name": "Palantir Technologies Inc."
+    },
+    {
+      "ticker": "QCOM",
+      "registered_name": "Qualcomm",
+      "official_name": "QUALCOMM INC/DE"
+    },
+    {
+      "ticker": "REGN",
+      "registered_name": "Regeneron",
+      "official_name": "REGENERON PHARMACEUTICALS, INC."
+    },
+    {
+      "ticker": "ROST",
+      "registered_name": "Ross Stores",
+      "official_name": "ROSS STORES, INC."
+    },
+    {
+      "ticker": "SBUX",
+      "registered_name": "Starbucks",
+      "official_name": "STARBUCKS CORP"
+    },
+    {
+      "ticker": "SHOP",
+      "registered_name": "Shopify",
+      "official_name": "SHOPIFY INC."
+    },
+    {
+      "ticker": "SNOW",
+      "registered_name": "Snowflake",
+      "official_name": "Snowflake Inc."
+    },
+    {
+      "ticker": "SO",
+      "registered_name": "Southern Company",
+      "official_name": "SOUTHERN CO"
+    },
+    {
+      "ticker": "SPGI",
+      "registered_name": "S&P Global",
+      "official_name": "S&P Global Inc."
+    },
+    {
+      "ticker": "T",
+      "registered_name": "AT&T",
+      "official_name": "AT&T INC."
+    },
+    {
+      "ticker": "TJX",
+      "registered_name": "TJX Companies",
+      "official_name": "TJX COMPANIES INC /DE/"
+    },
+    {
+      "ticker": "TMO",
+      "registered_name": "Thermo Fisher Scientific",
+      "official_name": "THERMO FISHER SCIENTIFIC INC."
+    },
+    {
+      "ticker": "TSLA",
+      "registered_name": "Tesla",
+      "official_name": "Tesla, Inc."
+    },
+    {
+      "ticker": "TXN",
+      "registered_name": "Texas Instruments",
+      "official_name": "TEXAS INSTRUMENTS INC"
+    },
+    {
+      "ticker": "UBER",
+      "registered_name": "Uber Technologies",
+      "official_name": "Uber Technologies, Inc"
+    },
+    {
+      "ticker": "UNH",
+      "registered_name": "UnitedHealth Group",
+      "official_name": "UNITEDHEALTH GROUP INC"
+    },
+    {
+      "ticker": "UPS",
+      "registered_name": "United Parcel Service",
+      "official_name": "UNITED PARCEL SERVICE INC"
+    },
+    {
+      "ticker": "V",
+      "registered_name": "Visa",
+      "official_name": "VISA INC."
+    },
+    {
+      "ticker": "VRTX",
+      "registered_name": "Vertex Pharmaceuticals",
+      "official_name": "VERTEX PHARMACEUTICALS INC / MA"
+    },
+    {
+      "ticker": "VZ",
+      "registered_name": "Verizon",
+      "official_name": "VERIZON COMMUNICATIONS INC"
+    },
+    {
+      "ticker": "WFC",
+      "registered_name": "Wells Fargo",
+      "official_name": "WELLS FARGO & COMPANY/MN"
+    },
+    {
+      "ticker": "WM",
+      "registered_name": "Waste Management",
+      "official_name": "WASTE MANAGEMENT INC"
+    },
+    {
+      "ticker": "WMT",
+      "registered_name": "Walmart",
+      "official_name": "Walmart Inc."
+    },
+    {
+      "ticker": "XOM",
+      "registered_name": "Exxon Mobil",
+      "official_name": "ExxonMobil Holdings Corp"
+    },
+    {
+      "ticker": "ZTS",
+      "registered_name": "Zoetis",
+      "official_name": "Zoetis Inc."
+    }
+  ]
+}
