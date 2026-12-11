@@ -1,562 +1,562 @@
 {
     "7974.T": {
         "last_close": 9042.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6501.T": {
         "last_close": 5593.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "AAPL": {
-        "last_close": 352.3,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 341.4,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "MSFT": {
-        "last_close": 457.9,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 441.6,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "7203.T": {
         "last_close": 3373.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6758.T": {
         "last_close": 4118.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "8035.T": {
         "last_close": 8025.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6861.T": {
         "last_close": 15355.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "9983.T": {
         "last_close": 79840.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "9432.T": {
         "last_close": 174.9,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "9433.T": {
         "last_close": 2825.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "8306.T": {
         "last_close": 3184.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "8316.T": {
         "last_close": 3055.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "4502.T": {
         "last_close": 7207.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6098.T": {
         "last_close": 17715.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "9984.T": {
         "last_close": 3458.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "8058.T": {
         "last_close": 5282.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "8001.T": {
         "last_close": 2312.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "8053.T": {
         "last_close": 1627.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "8766.T": {
         "last_close": 591.1,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "4661.T": {
         "last_close": 3746.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6902.T": {
         "last_close": 1974.5,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6981.T": {
         "last_close": 5449.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6594.T": {
         "last_close": 1763.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "7741.T": {
         "last_close": 24890.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "9101.T": {
         "last_close": 6862.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "9107.T": {
         "last_close": 3240.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "9104.T": {
         "last_close": 6851.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "5411.T": {
         "last_close": 1849.5,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "5401.T": {
         "last_close": 684.2,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "4503.T": {
         "last_close": 2843.5,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "2503.T": {
         "last_close": 3160.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "2502.T": {
         "last_close": 1825.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "2914.T": {
         "last_close": 6090.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "3382.T": {
         "last_close": 2222.5,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "3092.T": {
         "last_close": 1203.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "3289.T": {
         "last_close": 1191.5,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "3407.T": {
         "last_close": 1614.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "3401.T": {
         "last_close": 1762.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "3861.T": {
         "last_close": 852.6,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "3863.T": {
         "last_close": 1225.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "4063.T": {
         "last_close": 5720.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "4188.T": {
         "last_close": 1090.5,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "4208.T": {
         "last_close": 3389.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "4452.T": {
         "last_close": 4222.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "4506.T": {
         "last_close": 1930.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "4519.T": {
         "last_close": 7344.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "4523.T": {
         "last_close": 5512.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "4543.T": {
         "last_close": 2485.5,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "4578.T": {
         "last_close": 13070.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "4901.T": {
         "last_close": 3925.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "4911.T": {
         "last_close": 4380.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "5020.T": {
         "last_close": 1206.5,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "5108.T": {
         "last_close": 4393.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "5201.T": {
         "last_close": 4946.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "5214.T": {
         "last_close": 4899.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "5332.T": {
         "last_close": 5332.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "5406.T": {
         "last_close": 1951.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "5713.T": {
         "last_close": 6432.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "5802.T": {
         "last_close": 1499.5,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "5803.T": {
         "last_close": 2390.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "5901.T": {
         "last_close": 4521.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6099.T": {
         "last_close": 823.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6301.T": {
         "last_close": 6100.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6367.T": {
         "last_close": 24015.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6471.T": {
         "last_close": 1004.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6473.T": {
         "last_close": 2094.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6503.T": {
         "last_close": 4859.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6504.T": {
         "last_close": 11475.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6506.T": {
         "last_close": 3777.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6586.T": {
         "last_close": 5396.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6645.T": {
         "last_close": 5040.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6674.T": {
         "last_close": 4428.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6723.T": {
         "last_close": 2720.5,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6752.T": {
         "last_close": 3024.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6754.T": {
         "last_close": 2398.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6762.T": {
         "last_close": 2477.5,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6770.T": {
         "last_close": 1964.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6841.T": {
         "last_close": 4494.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6857.T": {
         "last_close": 27015.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6901.T": {
@@ -566,947 +566,947 @@
     },
     "6954.T": {
         "last_close": 5628.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "6971.T": {
         "last_close": 2908.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "7011.T": {
         "last_close": 3071.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "7012.T": {
         "last_close": 1817.5,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "7201.T": {
         "last_close": 238.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "7267.T": {
         "last_close": 1824.5,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "7270.T": {
         "last_close": 2754.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "7731.T": {
         "last_close": 1582.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "7733.T": {
         "last_close": 1964.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "7751.T": {
         "last_close": 5061.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "8031.T": {
         "last_close": 4665.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "8113.T": {
         "last_close": 1082.5,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "8267.T": {
         "last_close": 1114.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "8308.T": {
         "last_close": 2019.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "8411.T": {
         "last_close": 7721.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "8591.T": {
         "last_close": 5350.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "8769.T": {
         "last_close": 605.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "8802.T": {
         "last_close": 4044.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "9020.T": {
         "last_close": 3995.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "9022.T": {
         "last_close": 4381.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "9021.T": {
         "last_close": 3253.0,
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01",
+        "last_checked_at": "2026-12-11 14:20:08",
         "last_trade_date": "2026-12-10"
     },
     "AMZN": {
-        "last_close": 257.5,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 249.9,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "NVDA": {
-        "last_close": 132.8,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 125.6,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "META": {
-        "last_close": 651.2,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 649.3,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "GOOGL": {
-        "last_close": 282.5,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 272.0,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "GOOG": {
-        "last_close": 278.6,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 268.3,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "TSLA": {
-        "last_close": 349.0,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 347.9,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "UNH": {
-        "last_close": 359.7,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 346.0,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "XOM": {
-        "last_close": 163.3,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 161.0,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "JNJ": {
-        "last_close": 266.6,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 257.2,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "JPM": {
-        "last_close": 312.7,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 303.2,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "V": {
-        "last_close": 439.7,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 430.5,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "PG": {
-        "last_close": 176.5,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 173.7,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "MA": {
-        "last_close": 676.7,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 663.3,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "HD": {
-        "last_close": 350.6,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 345.1,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "CVX": {
-        "last_close": 212.4,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 210.1,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "MRK": {
-        "last_close": 141.9,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 139.5,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "ABBV": {
-        "last_close": 291.5,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 293.0,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "PEP": {
-        "last_close": 136.5,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 134.2,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "KO": {
-        "last_close": 96.1,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 95.2,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "AVGO": {
-        "last_close": 316.4,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 322.7,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "COST": {
-        "last_close": 1081.2,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 1066.3,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "WMT": {
-        "last_close": 126.2,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 124.6,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "BAC": {
-        "last_close": 46.4,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 45.3,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "DIS": {
-        "last_close": 133.2,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 132.4,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "MCD": {
-        "last_close": 282.3,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 283.3,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "CSCO": {
-        "last_close": 120.6,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 116.1,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "PFE": {
-        "last_close": 28.4,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 28.0,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "TMO": {
-        "last_close": 696.4,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 673.9,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "ACN": {
-        "last_close": 243.7,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 240.1,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "DHR": {
-        "last_close": 230.6,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 222.1,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "LIN": {
-        "last_close": 520.0,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 508.0,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "WFC": {
-        "last_close": 79.4,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 76.8,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "TXN": {
-        "last_close": 284.5,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 269.8,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "UPS": {
-        "last_close": 113.8,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 109.2,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "NEE": {
-        "last_close": 84.9,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 82.4,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "RTX": {
-        "last_close": 205.6,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 204.7,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "IBM": {
-        "last_close": 283.6,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 278.4,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "INTC": {
-        "last_close": 57.5,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 53.3,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "AMD": {
-        "last_close": 437.9,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 407.5,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "NFLX": {
-        "last_close": 59.9,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 60.0,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "QCOM": {
-        "last_close": 161.0,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 152.0,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "SBUX": {
-        "last_close": 108.1,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 104.2,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "AMAT": {
-        "last_close": 326.0,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 296.9,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "LOW": {
-        "last_close": 235.1,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 228.4,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "CAT": {
-        "last_close": 574.9,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 530.2,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "BLK": {
-        "last_close": 1139.5,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 1091.1,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "GE": {
-        "last_close": 346.1,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 335.0,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "HON": {
-        "last_close": 235.8,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 227.2,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "BA": {
-        "last_close": 162.4,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 158.0,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "MDT": {
-        "last_close": 93.0,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 89.9,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "SPGI": {
-        "last_close": 475.0,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 460.6,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "GS": {
-        "last_close": 816.2,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 790.6,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "PLD": {
-        "last_close": 127.3,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 124.5,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "ADBE": {
-        "last_close": 208.1,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 204.0,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "NOW": {
-        "last_close": 84.0,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 79.9,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "BKNG": {
-        "last_close": 155.4,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 151.6,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "ISRG": {
-        "last_close": 412.6,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 395.6,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "LMT": {
-        "last_close": 621.8,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 618.3,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "EL": {
-        "last_close": 112.4,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 107.2,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "MO": {
-        "last_close": 78.6,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 77.3,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "DE": {
-        "last_close": 663.9,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 634.5,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "C": {
-        "last_close": 112.6,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 109.0,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "T": {
-        "last_close": 22.3,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 22.5,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "VZ": {
-        "last_close": 48.4,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 48.0,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "FDX": {
-        "last_close": 307.2,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 300.0,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "SO": {
-        "last_close": 94.5,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 93.9,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "DUK": {
-        "last_close": 129.8,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 129.1,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "AEP": {
-        "last_close": 127.7,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 124.1,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "REGN": {
-        "last_close": 1052.0,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 1035.6,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "GILD": {
-        "last_close": 171.6,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 169.4,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "VRTX": {
-        "last_close": 541.1,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 524.6,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "CSX": {
-        "last_close": 49.7,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 48.2,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "NSC": {
-        "last_close": 329.8,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 321.3,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "BDX": {
-        "last_close": 211.5,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 205.3,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "CL": {
-        "last_close": 99.5,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 98.2,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "MNST": {
-        "last_close": 44.1,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 42.8,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "KDP": {
-        "last_close": 34.2,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 33.1,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "WM": {
-        "last_close": 244.2,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 242.4,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "ADP": {
-        "last_close": 321.9,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 316.4,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "ORCL": {
-        "last_close": 99.3,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 96.8,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "CRM": {
-        "last_close": 174.8,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 169.4,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "PANW": {
-        "last_close": 455.9,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 439.1,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "FTNT": {
-        "last_close": 175.8,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 171.4,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "HCA": {
-        "last_close": 476.0,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 477.1,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "LRCX": {
-        "last_close": 191.7,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 177.9,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "MU": {
-        "last_close": 739.1,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 709.8,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "ZTS": {
-        "last_close": 83.4,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 81.8,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "MAR": {
-        "last_close": 426.3,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 421.3,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "ETN": {
-        "last_close": 336.6,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 319.9,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "EMR": {
-        "last_close": 161.5,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 152.8,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "ROST": {
-        "last_close": 195.0,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 190.0,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "TJX": {
-        "last_close": 137.6,
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01",
-        "last_trade_date": "2026-12-09"
+        "last_close": 133.0,
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08",
+        "last_trade_date": "2026-12-10"
     },
     "3697.T": {
         "last_close": 1268.0,
         "last_trade_date": "2026-12-10",
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_checked_at": "2026-12-11 14:20:08"
     },
     "3993.T": {
         "last_close": 2850.0,
         "last_trade_date": "2026-12-10",
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_checked_at": "2026-12-11 14:20:08"
     },
     "4385.T": {
         "last_close": 3559.0,
         "last_trade_date": "2026-12-10",
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_checked_at": "2026-12-11 14:20:08"
     },
     "4443.T": {
         "last_close": 1890.0,
         "last_trade_date": "2026-12-10",
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_checked_at": "2026-12-11 14:20:08"
     },
     "4478.T": {
         "last_close": 2823.0,
         "last_trade_date": "2026-12-10",
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_checked_at": "2026-12-11 14:20:08"
     },
     "4480.T": {
         "last_close": 1989.0,
         "last_trade_date": "2026-12-10",
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_checked_at": "2026-12-11 14:20:08"
     },
     "5032.T": {
         "last_close": 3400.0,
         "last_trade_date": "2026-12-10",
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_checked_at": "2026-12-11 14:20:08"
     },
     "5246.T": {
         "last_close": 929.0,
         "last_trade_date": "2026-12-10",
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_checked_at": "2026-12-11 14:20:08"
     },
     "5253.T": {
         "last_close": 1236.0,
         "last_trade_date": "2026-12-10",
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_checked_at": "2026-12-11 14:20:08"
     },
     "BRK-B": {
-        "last_close": 571.5,
-        "last_trade_date": "2026-12-09",
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_close": 563.5,
+        "last_trade_date": "2026-12-10",
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08"
     },
     "ABNB": {
-        "last_close": 189.6,
-        "last_trade_date": "2026-12-09",
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_close": 184.1,
+        "last_trade_date": "2026-12-10",
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08"
     },
     "CRWD": {
-        "last_close": 246.4,
-        "last_trade_date": "2026-12-09",
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_close": 234.6,
+        "last_trade_date": "2026-12-10",
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08"
     },
     "DDOG": {
-        "last_close": 184.8,
-        "last_trade_date": "2026-12-09",
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_close": 174.4,
+        "last_trade_date": "2026-12-10",
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08"
     },
     "MDB": {
-        "last_close": 270.6,
-        "last_trade_date": "2026-12-09",
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_close": 260.0,
+        "last_trade_date": "2026-12-10",
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08"
     },
     "MELI": {
-        "last_close": 1462.0,
-        "last_trade_date": "2026-12-09",
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_close": 1420.0,
+        "last_trade_date": "2026-12-10",
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08"
     },
     "NET": {
-        "last_close": 349.6,
-        "last_trade_date": "2026-12-09",
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_close": 330.9,
+        "last_trade_date": "2026-12-10",
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08"
     },
     "PLTR": {
-        "last_close": 188.4,
-        "last_trade_date": "2026-12-09",
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_close": 180.9,
+        "last_trade_date": "2026-12-10",
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08"
     },
     "SHOP": {
-        "last_close": 154.1,
-        "last_trade_date": "2026-12-09",
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_close": 146.2,
+        "last_trade_date": "2026-12-10",
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08"
     },
     "SNOW": {
-        "last_close": 292.2,
-        "last_trade_date": "2026-12-09",
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_close": 279.4,
+        "last_trade_date": "2026-12-10",
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08"
     },
     "UBER": {
-        "last_close": 61.6,
-        "last_trade_date": "2026-12-09",
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_close": 60.5,
+        "last_trade_date": "2026-12-10",
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08"
     },
     "464A.T": {
         "last_close": 1015.0,
         "last_trade_date": "2026-12-10",
-        "updated": true,
+        "updated": false,
         "last_update_time": "2026-12-10 20:05:01",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_checked_at": "2026-12-11 14:20:08"
     },
     "MRSH": {
-        "last_close": 213.2,
-        "last_trade_date": "2026-12-09",
-        "updated": false,
-        "last_update_time": "2026-12-10 07:04:27",
-        "last_checked_at": "2026-12-10 20:05:01"
+        "last_close": 208.8,
+        "last_trade_date": "2026-12-10",
+        "updated": true,
+        "last_update_time": "2026-12-11 14:20:08",
+        "last_checked_at": "2026-12-11 14:20:08"
     }
 }
